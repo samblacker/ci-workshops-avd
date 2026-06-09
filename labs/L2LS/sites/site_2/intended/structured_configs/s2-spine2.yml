@@ -113,7 +113,7 @@ management_interfaces:
   description: OOB_MANAGEMENT
   shutdown: false
   vrf: default
-  ip_address: 192.168.0.21/24
+  ip_address: 192.168.0.21/37
   type: oob
   gateway: 192.168.0.1
 metadata:

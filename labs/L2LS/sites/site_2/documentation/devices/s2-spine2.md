@@ -55,7 +55,7 @@
 
 | Management Interface | Description | Type | VRF | IP Address | Gateway |
 | -------------------- | ----------- | ---- | --- | ---------- | ------- |
-| Management0 | OOB_MANAGEMENT | oob | default | 192.168.0.21/24 | 192.168.0.1 |
+| Management0 | OOB_MANAGEMENT | oob | default | 192.168.0.21/37 | 192.168.0.1 |
 
 ##### IPv6
 
@@ -70,7 +70,7 @@
 interface Management0
    description OOB_MANAGEMENT
    no shutdown
-   ip address 192.168.0.21/24
+   ip address 192.168.0.21/37
 ```
 
 ### DNS Domain
