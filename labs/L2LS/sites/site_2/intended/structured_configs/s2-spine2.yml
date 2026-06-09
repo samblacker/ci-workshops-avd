@@ -3,6 +3,10 @@ aaa_authorization:
     default: local
 aaa_root:
   disabled: true
+banners:
+  motd: 'You shall not pass. Unless you are authorized. Then you shall pass.
+
+    EOF'
 config_end: true
 daemon_terminattr:
   cvaddrs:
@@ -124,6 +128,15 @@ local_users:
   sha512_password: $6$4948a6997e4380de$At0zet6K1dvQ4C3i4idgKji9Hn0nSrZZiKs9z73cJoWMEeQbYIvE90C1ee6u/HLtdjO9i5Xjx/dJRW6Uv0F2T.
   ssh_key: ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC6/vHfsR26uA5pxlCKaFOtqLuXa9hkFKjilmiZb6uqIDkT/AScUUmpPRcO/9GkrGl61PvRO1/EmaaC4ngTVQXR4jQ9i68um8Iq7TrB6CHmABQmPcU+mBNXnBdzIdmMnlDADNsc6jsSE5hpR7J/89TZmEUEO8gq5GLippjFjzc/EuR9yRi3QnQ9cYvSp//by9Op8e/qYKw5rdHBee27vKXBwnBnvjw39HEKPqra2QMGf9SRMMmZJNg90ebZLRZJUyMsaUoNK6SWTDevoz1xXUJYy3zKubG/nUP65O/npPHcKXSoj6mX2MpjkldJV7gIT+RbLs68UJlPA2dN93+4m8Il
     arista@university-of-alberta-atd-12-4e304987-eos
+logging:
+  vrfs:
+  - name: default
+    source_interface: Management0
+    hosts:
+    - name: 10.200.0.108
+      protocol: udp
+    - name: 10.200.1.108
+      protocol: udp
 loopback_interfaces:
 - name: Loopback0
   description: ROUTER_ID
